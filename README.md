@@ -35,7 +35,7 @@ exist under `AGING_DATA_ROOT`.
    - `age_estimation_figures.ipynb`: age scatterplots and Bland-Altman plots,
      AUC at different age cutoffs, demographic/clinical subgroup sensitivity
      analyses, cross-modality scatterplots, and patient selection for the
-     GRADCAM/saliency-map figures.
+     GRADCAM/saliency-map figures. `age_estimation_figures.py` is a plain-script version of `age_estimation_figures.ipynb`.
    - `delong_auc_ci.py`: DeLong method for AUC confidence intervals.
      Adapted from third-party code
      ([yandexdataschool/roc_comparison](https://github.com/yandexdataschool/roc_comparison),
